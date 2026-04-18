@@ -1,0 +1,139 @@
+{
+  "tickets": [
+    {
+      "id": "fc3b9b74-3a54-416e-9d82-8bf68e529cb8",
+      "title": "Error 1",
+      "description": "detalle",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": "Cristian R"
+    },
+    {
+      "id": "459b9738-4a9a-464d-aef2-575237976859",
+      "title": "Prueba",
+      "description": "Test",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    }
+  ],
+  "notifications": [
+    {
+      "id": "51000554-e1d3-4368-a65c-844b49f53d6b",
+      "title": "Problema 1",
+      "description": "Ocurrió un error en el sistema",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": "Carlos"
+    },
+    {
+      "id": "9a51d371-f133-47c2-aa79-d12f42602f5e",
+      "type": "email",
+      "message": "El ticket 5641d309-b593-4df5-82f4-149301f4474a fue asignado a Cristian",
+      "status": "pending",
+      "ticketId": "5641d309-b593-4df5-82f4-149301f4474a"
+    },
+    {
+      "id": "6dfd69ef-423f-4e2d-a87a-ce9c0c1f04ea",
+      "type": "push",
+      "message": "El ticket 5641d309-b593-4df5-82f4-149301f4474a cambió a asignado",
+      "status": "pending",
+      "ticketId": "5641d309-b593-4df5-82f4-149301f4474a"
+    },
+    {
+      "id": "74d1d173-9b9d-4af5-b174-21e3699f66c5",
+      "type": "email",
+      "message": "El ticket 51000554-e1d3-4368-a65c-844b49f53d6b fue asignado a Luis",
+      "status": "pending",
+      "ticketId": "51000554-e1d3-4368-a65c-844b49f53d6b"
+    },
+    {
+      "id": "6d74cdf6-74da-437b-bc4e-e8bab0da4b94",
+      "type": "email",
+      "message": "El ticket 51000554-e1d3-4368-a65c-844b49f53d6b fue asignado a Carlos",
+      "status": "pending",
+      "ticketId": "51000554-e1d3-4368-a65c-844b49f53d6b"
+    },
+    {
+      "id": "546e78c6-75e5-4d0b-8621-31ba0298eca0",
+      "title": "Error 1",
+      "description": "detalle",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "86222cf6-c8ee-4681-8414-53c2d23d681f",
+      "type": "email",
+      "message": "Nuevo ticket creado: Error 1",
+      "status": "pending",
+      "ticketId": "546e78c6-75e5-4d0b-8621-31ba0298eca0"
+    },
+    {
+      "id": "c17a201f-481b-4177-a481-bcaac108de13",
+      "title": "Error 1",
+      "description": "detalle",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "68f4a197-daeb-4497-ace4-3f939d91b1a9",
+      "type": "email",
+      "message": "Nuevo ticket creado: Error 1",
+      "status": "pending",
+      "ticketId": "c17a201f-481b-4177-a481-bcaac108de13"
+    },
+    {
+      "id": "06476b3b-ae51-4460-b4a9-e7389f6c6805",
+      "title": "Error 1",
+      "description": "detalle",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "3c8a244b-af29-4b27-b3d0-76eaf36564af",
+      "type": "email",
+      "message": "Nuevo ticket creado: Error 1",
+      "status": "pending",
+      "ticketId": "06476b3b-ae51-4460-b4a9-e7389f6c6805"
+    },
+    {
+      "id": "96890c4a-77a8-45d5-9575-a82ac2d3faee",
+      "title": "Error 1",
+      "description": "detalle",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "cde767a8-5a39-4742-9bb4-3667c641c80e",
+      "type": "email",
+      "message": "Nuevo ticket creado: Error 1",
+      "status": "pending",
+      "ticketId": "96890c4a-77a8-45d5-9575-a82ac2d3faee"
+    },
+    {
+      "id": "59123fc4-dbc4-4c2f-acff-1bf1521f0de4",
+      "type": "email",
+      "message": "Nuevo ticket creado: Error 1",
+      "status": "pending",
+      "ticketId": "fc3b9b74-3a54-416e-9d82-8bf68e529cb8"
+    },
+    {
+      "id": "fc449445-1052-4dca-b75b-19dce51d5268",
+      "type": "email",
+      "message": "El ticket fc3b9b74-3a54-416e-9d82-8bf68e529cb8 fue asignado a Cristian R",
+      "status": "pending",
+      "ticketId": "fc3b9b74-3a54-416e-9d82-8bf68e529cb8"
+    },
+    {
+      "id": "7a59e29b-1109-4146-b344-2b6772be64b0",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba",
+      "status": "pending",
+      "ticketId": "459b9738-4a9a-464d-aef2-575237976859"
+    }
+  ]
+}
